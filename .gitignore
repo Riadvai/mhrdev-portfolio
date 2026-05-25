@@ -4,3 +4,4 @@ vendor/
 Thumbs.db
 wp-config.php
 *.log
+wp-content/ai1wm-backups/
