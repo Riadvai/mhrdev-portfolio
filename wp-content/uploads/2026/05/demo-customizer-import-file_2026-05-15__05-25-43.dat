@@ -1,0 +1,11 @@
+a:4:{s:8:"template";s:6:"jayden";s:4:"mods";a:3:{i:0;b:0;s:18:"nav_menu_locations";a:0:{}s:18:"custom_css_post_id";i:330;}s:7:"options";a:2:{s:9:"site_icon";s:3:"316";s:23:"nav_menus_created_posts";a:0:{}}s:6:"wp_css";s:107:".img_bg-1{
+	top: 0px !important
+}
+
+.img_bg-2{
+	top: -1300px !important
+}
+
+.img_bg-3{
+	top: 0px !important
+}";}

@@ -1,0 +1,42 @@
+
+---Downloaded files---
+The import files for: Main Demo were successfully downloaded!
+Initial max execution time = 1200
+Files info:
+Site URL = http://mhrdev.local
+Data file = C:\Users\Rejaul Islam\Local Sites\mhrdev\app\public/wp-content/uploads/2026/05/demo-content-import-file_2026-05-15__05-25-43.xml
+Widget file = C:\Users\Rejaul Islam\Local Sites\mhrdev\app\public/wp-content/uploads/2026/05/demo-widgets-import-file_2026-05-15__05-25-43.json
+Customizer file = C:\Users\Rejaul Islam\Local Sites\mhrdev\app\public/wp-content/uploads/2026/05/demo-customizer-import-file_2026-05-15__05-25-43.dat
+Redux files:
+not defined!
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+[ERROR] Failed to import "11" (Media)
+
+
+------
+New AJAX call!
+[ERROR] Failed to import "12" (Media)
+
+
+---Importing widgets---
+Main Sidebar : 
+
+Block - No Title - Widget already exists
+Block - No Title - Widget already exists
+Block - No Title - Widget already exists
+Block - No Title - Widget already exists
+Block - No Title - Widget already exists
+
+
+
+---Importing customizer settings---
+Customizer settings import finished!
+
+---ocdi/after_import---
+
